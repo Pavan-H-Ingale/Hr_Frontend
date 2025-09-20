@@ -1,0 +1,171 @@
+/* Container */
+.leave-container {
+  position: relative;
+  min-height: 100vh;
+  background: url("https://wallpapers.com/images/featured/hd-nature-ngdfb9h966h4z3le.jpg") no-repeat center center fixed;
+  background-size: cover;
+  padding: 30px;
+  font-family: "Courier New", monospace;
+  color: #00ff9d;
+}
+
+/* Overlay */
+.leave-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 10, 0.85);
+  z-index: -1;
+}
+
+/* Heading */
+.heading {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 0 0 15px #00ff9d, 0 0 30px #00ff9d;
+}
+
+/* Form */
+.leave-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid #00ff9d;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #00ff9d;
+  margin-bottom: 20px;
+}
+
+.leave-form input {
+  flex: 1 1 200px;
+  padding: 10px;
+  background: #111;
+  border: 1px solid #00ff9d;
+  border-radius: 6px;
+  color: #00ff9d;
+}
+
+.leave-form input:focus {
+  outline: none;
+  box-shadow: 0 0 10px #00ff9d;
+}
+
+.leave-form .btn-primary {
+  background: #00ff9d;
+  border: none;
+  font-weight: bold;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.leave-form .btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00ff9d;
+}
+
+/* Error */
+.error-message {
+  color: #ff3b3b;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-shadow: 0 0 10px #ff3b3b;
+}
+
+/* Table */
+.leave-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(0, 0, 0, 0.6);
+  color: #00ff9d;
+  border: 1px solid #00ff9d;
+  box-shadow: 0 0 15px #00ff9d;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.leave-table th,
+.leave-table td {
+  padding: 12px;
+  border: 1px solid #00ff9d;
+  text-align: center;
+}
+
+.leave-table th {
+  background: rgba(0, 255, 157, 0.2);
+  text-shadow: 0 0 10px #00ff9d;
+}
+
+.leave-table tr:hover {
+  background: rgba(0, 255, 157, 0.1);
+}
+
+/* Status Badges */
+.status-badge {
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.status-badge.pending {
+  background: rgba(255, 255, 0, 0.2);
+  color: yellow;
+  border: 1px solid yellow;
+}
+
+.status-badge.approved {
+  background: rgba(0, 255, 0, 0.2);
+  color: #00ff9d;
+  border: 1px solid #00ff9d;
+}
+
+.status-badge.rejected {
+  background: rgba(255, 0, 0, 0.2);
+  color: #ff3b3b;
+  border: 1px solid #ff3b3b;
+}
+
+/* Row Highlights */
+.row-approved {
+  background: rgba(0, 255, 0, 0.05);
+}
+.row-rejected {
+  background: rgba(255, 0, 0, 0.05);
+}
+.row-pending {
+  background: rgba(255, 255, 0, 0.05);
+}
+
+/* Action Buttons */
+.btn-success {
+  background: #00ff9d;
+  border: none;
+  margin-right: 5px;
+  font-weight: bold;
+  color: black;
+  transition: 0.2s;
+}
+
+.btn-success:hover {
+  box-shadow: 0 0 15px #00ff9d;
+}
+
+.btn-danger {
+  background: #ff3b3b;
+  border: none;
+  font-weight: bold;
+  color: white;
+  transition: 0.2s;
+}
+
+.btn-danger:hover {
+  box-shadow: 0 0 15px #ff3b3b;
+}
